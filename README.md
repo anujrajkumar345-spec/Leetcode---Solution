@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0009-palindrome-number/) | Easy |
 | [0507-perfect-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0507-perfect-number/) | Easy |
+| [1903-largest-odd-number-in-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -18,4 +19,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0344-reverse-string/) | Easy |
+| [1903-largest-odd-number-in-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1903-largest-odd-number-in-string/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1903-largest-odd-number-in-string/) | Easy |
 <!---LeetCode Topics End-->
