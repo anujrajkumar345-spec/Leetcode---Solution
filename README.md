@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0344-reverse-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -24,4 +25,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1903-largest-odd-number-in-string/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0014-longest-common-prefix/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
