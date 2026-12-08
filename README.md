@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0205-isomorphic-strings](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0344-reverse-string/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0796-rotate-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0796-rotate-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Greedy
@@ -41,12 +42,26 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0205-isomorphic-strings](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0242-valid-anagram/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0242-valid-anagram/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0796-rotate-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0796-rotate-string/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
 <!---LeetCode Topics End-->
