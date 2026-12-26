@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0027-remove-element/) | Easy |
 | [0125-valid-palindrome](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0344-reverse-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0027-remove-element/) | Easy |
 | [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0268-missing-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0485-max-consecutive-ones/) | Easy |
