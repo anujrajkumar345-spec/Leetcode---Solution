@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0344-reverse-string/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -41,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0268-missing-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -60,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
