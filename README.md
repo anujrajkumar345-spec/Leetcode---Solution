@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0009-palindrome-number/) | Easy |
+| [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0507-perfect-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -37,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0268-missing-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -82,4 +84,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0268-missing-number/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
