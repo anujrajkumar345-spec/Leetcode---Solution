@@ -47,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0027-remove-element/) | Easy |
+| [0053-maximum-subarray](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0053-maximum-subarray/) | Medium |
 | [0088-merge-sorted-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0088-merge-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0204-count-primes/) | Medium |
@@ -122,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0053-maximum-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -131,4 +133,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0509-fibonacci-number/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/anujrajkumar345-spec/Leetcode---Solution/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
